@@ -1,0 +1,4 @@
+Comandos de Maquinas Virtuais 
+lsb_release -a 
+uname -r 
+hostname 
