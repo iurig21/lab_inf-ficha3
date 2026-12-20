@@ -2,3 +2,4 @@ Comandos Basicos de Terminal
 pwd - Mostra o caminho completo da pasta atual. 
 ls - Lista os ficheiros e pastas do diretorio. 
 mkdir - Cria uma nova diretoria no sistema. 
+"Comando adicional - Exemplo de alteracao feita pelo dono." 
