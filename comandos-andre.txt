@@ -1,0 +1,4 @@
+Comandos Git
+1. git status - Mostra o estado do repositorio.
+2. git branch - Lista ou cria ramos.
+3. git merge - Junta alteracoes de outro ramo.
