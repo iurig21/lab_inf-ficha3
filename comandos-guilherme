@@ -1,0 +1,4 @@
+ Comandos de Git  
+1. git status - Mostra o estado atual do repositorio. 
+2. git pull - Descarrega as alteracoes do repositorio remoto. 
+3. git log - Exibe o historico de commits. 
